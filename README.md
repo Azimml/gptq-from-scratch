@@ -132,6 +132,7 @@ quantize.py        Symmetric uniform quantization (per-row and per-group scales)
 model_utils.py     Model loading, calibration data, block-input extraction
 evaluate.py        WikiText-2 perplexity via a sliding window
 generate_figures.py  Reproduces the README figures (matplotlib)
+examples/          Small runnable demos (GPTQ vs. round-to-nearest on a synthetic layer)
 tests/             pytest suite (primitives, GPTQ math, arch accessors, end-to-end)
 ```
 
@@ -216,6 +217,10 @@ python main.py --model gpt2 --device cpu --quantize --bits 4 \
 
 # Reproduce the README figures
 python generate_figures.py
+
+# Quick sanity check without downloading a model:
+# GPTQ vs. round-to-nearest on a synthetic layer with correlated inputs
+python examples/gptq_vs_rtn_synthetic.py
 ```
 
 ## Testing & Development
